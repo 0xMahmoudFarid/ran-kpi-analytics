@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36550193/README.1.md)
 # Enterprise RAN Performance Analytics & Automation Platform
 
 An end-to-end pipeline that turns raw LTE drive test measurements into KPI reports and an interactive dashboard. It cleans the data with Python, stores it in a SQL database, flags problem cells automatically, and visualizes the results in Power BI.
